@@ -7,7 +7,7 @@ const money=n=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).
 const details=[
 {name:'Brasileiro',image:'volume-brasileiro-2',description:'Fios em destaque, com um acabamento leve para realçar o olhar.',variants:[0]},
 {name:'Brasileiro Marrom',image:'brasileiro-marrom',description:'A tonalidade marrom em um resultado suave e delicado.',variants:[1]},
-{name:'Efeito Rímel',video:'efeito-rimel-1',description:'Cílios definidos e destacados, com o visual do efeito rímel.',variants:[2]},
+{name:'Efeito Rímel',image:'efeito-rimel-1',description:'Cílios definidos e destacados, com o visual do efeito rímel.',variants:[2]},
 {name:'Volume 5D',image:'volume-5d',description:'Um acabamento preenchido para quem gosta de volume em evidência.',variants:[3]},
 {name:'Volume 5D Marrom',image:'volume-5d-referencia',description:'O volume do 5D com a opção de fios marrons.',reference:true,variants:[4]},
 {name:'4D',image:'flower-4d',description:'Volume e definição, mantendo a suavidade e a leveza do olhar.',variants:[5]},
