@@ -55,4 +55,7 @@ dialog[open]::backdrop{animation:backdrop-open .25s ease}
 
 #service-0>img{height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 55%}
 
-.style-grid article:first-child>img{object-position:25% 57%}
+.style-grid article:first-child>img{object-position:65% 42%}
+
+/* Landscape player, with the eye centered inside the original layout. */
+.experience>video{object-fit:cover;object-position:50% 55%}
