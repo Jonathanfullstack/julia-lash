@@ -54,3 +54,5 @@ dialog[open]::backdrop{animation:backdrop-open .25s ease}
 #service-1>img{height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 60%}
 
 #service-0>img{height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 55%}
+
+.style-grid article:first-child>img{object-position:25% 57%}
