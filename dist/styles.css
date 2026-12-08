@@ -52,3 +52,5 @@ dialog[open]::backdrop{animation:backdrop-open .25s ease}
 
 /* Show the complete lash line on Brasileiro Marrom. */
 #service-1>img{height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 60%}
+
+#service-0>img{height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 55%}
